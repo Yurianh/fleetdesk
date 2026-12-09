@@ -60,7 +60,7 @@ Une carte attribuée au véhicule suit le véhicule quel que soit le conducteur 
 
 ### Le format des données exportées
 
-Une carte carburant produit des données de transaction : date, lieu, montant, parfois kilométrage saisi à la pompe. L'intérêt de ces données dépend entièrement de leur format d'export. Un relevé PDF mensuel oblige à ressaisir à la main ; un export structuré, ou une connexion directe à l'outil de gestion de flotte, permet de rapprocher automatiquement chaque plein du véhicule et du conducteur concernés.
+Une carte carburant produit des données de transaction : date, lieu, montant, parfois kilométrage saisi à la pompe. L'intérêt de ces données dépend entièrement de leur format d'export. Un relevé PDF mensuel oblige à ressaisir à la main ; un export structuré, ou une connexion directe à l'outil de gestion de flotte, permet de rapprocher automatiquement chaque plein du véhicule et du conducteur concernés. Quand l'émetteur ne propose aucun export standard, certaines entreprises font développer une connexion sur mesure avec leur outil, par exemple avec une [agence web haut de gamme](https://digitalairmedia.eu).
 
 ## Carte carburant et usage privé : le point de vigilance
 
